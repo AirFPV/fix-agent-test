@@ -71,3 +71,7 @@ a { color: inherit; }
   .nav { display: none; }
   .hero { padding: 72px 0 64px; }
 }
+
+.ls-faq { display: flex; flex-direction: column; gap: 24px; margin-top: 32px; }
+.ls-faq-item h3 { font-size: 20px; font-weight: 700; margin: 0 0 8px; overflow-wrap: anywhere; }
+.ls-faq-item p { margin: 0; color: var(--muted); }
